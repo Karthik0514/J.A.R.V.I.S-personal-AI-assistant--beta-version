@@ -1,0 +1,12 @@
+@"
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.wav
+*.png
+memory.json
+.vscode/
+.env
+jarvis_input.wav
+"@ | Out-File .gitignore
